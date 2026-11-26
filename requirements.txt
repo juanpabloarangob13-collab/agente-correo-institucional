@@ -1,0 +1,4 @@
+requests
+python-dotenv
+msal  # Opcional: necesario solo para correo graph
+

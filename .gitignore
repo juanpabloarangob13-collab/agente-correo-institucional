@@ -1,0 +1,7 @@
+.env
+.venv/
+datos/
+__pycache__/
+*.sqlite3
+token_cache.json
+
